@@ -1,16 +1,54 @@
-# React + Vite
+# SwethaBlogs – Blog Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack blog management application developed using React, Node.js, Express.js, and MongoDB.
 
-Currently, two official plugins are available:
+## Features
+- Create, view, edit, and delete blog posts
+- View individual blog details
+- Search blogs by title, author, and content
+- Filter blogs by category
+- Responsive design for desktop and mobile
+- Form validation
+- MongoDB database integration
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-## React Compiler
+## Project Structure
+- `src` – Frontend source files
+- `public` – Public assets
+- `server` – Backend API, routes, and database models
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the Oxlint configuration
+### Frontend
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Backend
+```bash
+cd server
+npm install
+node server.js
+```
+
+## Database Configuration
+
+This project uses MongoDB Atlas.
+
+Create a `.env` file inside the server folder and configure your MongoDB connection string and port.
+
+## Author
+Swetha
+
+## Purpose
+Developed as a Full Stack Development internship project.
